@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+yolo11n.onnx
+yolo11n.onnx.part
